@@ -20,7 +20,7 @@ let products=[],cat='Todos',cart=JSON.parse(localStorage.getItem('cart')||'{}'),
 /* Relógio e contatos */
 const tick=()=>{const n=new Date();$('#cd').textContent=n.toLocaleDateString('pt-BR');$('#ch').textContent=n.toLocaleTimeString('pt-BR');};
 tick();setInterval(tick,1000);$('#yr').textContent=new Date().getFullYear();
-const wl='https://wa.me/'+CONFIG.whatsapp;$('#wa').href=wl+'?text='+encodeURIComponent('Olá! Gostaria de saber mais sobre a criação de um site como este modelo de perfumaria e cosméticos.');$('#wa2').href=wl;
+const wl='https://wa.me/'+CONFIG.whatsapp;$('#wa').href=wl+'?text='+encodeURIComponent('Olá! Gostaria de saber mais sobre a criação de um catálogo/site como este modelo de perfumaria e cosméticos.');$('#wa2').href=wl;
 
 /* Dados: Firebase (ou demonstração local sem configuração) */
 async function init(){
