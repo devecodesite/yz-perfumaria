@@ -97,7 +97,7 @@ footer a:hover,footer span.l:hover{color:var(--gold-deep)}
 
 @media(max-width:760px){
  #burger{display:grid;place-items:center}
- #clock{display:none}.wa span{display:none}.wa{padding:10px 12px}
+ #clock{display:none}.wa span{display:none}.wa{padding:10px 10px}
  .navwrap nav{display:none}.navwrap.open nav{display:block}
  nav ul{flex-direction:column;gap:0;padding:0}nav button{width:100%;text-align:left}
  .fg{grid-template-columns:1fr}.row{grid-template-columns:1fr}
